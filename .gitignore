@@ -1,0 +1,6 @@
+node_modules/
+*.zip
+*.zip.*
+cmdline-tools/
+android-sdk/
+.DS_Store
